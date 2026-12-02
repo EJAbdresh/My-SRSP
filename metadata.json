@@ -1,0 +1,6 @@
+{
+  "name": "MYSQL ADMINPRO",
+  "description": "Деректер базасын басқарудың заманауи ортасы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

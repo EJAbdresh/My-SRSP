@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Press Start 2P", "Pixelify Sans", monospace;
+  --font-pixel-display: "Pixelify Sans", "Press Start 2P", monospace;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #050505;
+    color: #F5F5F5;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #050505;
+    color: #F5F5F5;
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262626;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #404040;
+  }
+}
+
+.dotted-rule {
+  border-top: 1px dotted #2A2A2A;
+}
+
+.dotted-rule-v {
+  border-right: 1px dotted #2A2A2A;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
